@@ -12,7 +12,7 @@ export const darkTheme = createTheme(themeContract, {
   },
   accent: {
     cyan: "#2FD9F4",
-    // reserved exclusively for the {ivan} logo brackets and {i} favicon — do not use elsewhere
+    // reserved exclusively for the logo line start and the favicon — do not use elsewhere
     violet: "#8B5CF6",
     teal: "#0D9488",
     slate: "#444748",

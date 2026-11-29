@@ -1,35 +1,56 @@
 import { style } from "@vanilla-extract/css";
 import { themeContract } from "../../styles/theme.css";
 
+// Name in wide capitals over one hairline: violet start, cyan end.
+// The line takes its width from the name, so it scales with it.
+const LINE = "1px";
+const END = "3px";
+
 export const logoAnchorStyle = style({
   textDecoration: "none",
   cursor: "pointer",
   display: "inline-flex",
   flexDirection: "column",
-  alignItems: "center",
-  gap: "4px",
+  gap: "6px",
 });
 
-export const logoWordStyle = style({
-  display: "flex",
-  alignItems: "baseline",
-  fontFamily: themeContract.font.narrative,
-  fontSize: "24px",
-  fontWeight: 700,
+export const logoNameStyle = style({
+  fontFamily: themeContract.font.display,
+  fontSize: "13px",
+  fontWeight: 500,
   lineHeight: 1,
+  letterSpacing: "0.3em",
+  marginRight: "-0.3em",
+  color: themeContract.text.primary,
+  whiteSpace: "nowrap",
+  "@media": {
+    "(max-width: 360px)": {
+      letterSpacing: "0.26em",
+      marginRight: "-0.26em",
+    },
+  },
 });
 
-export const bracketStyle = style({
-  color: themeContract.accent.violet,
-});
-
-export const ivanTextStyle = style({
-  color: themeContract.accent.cyan,
-  letterSpacing: "-0.02em",
-});
-
-export const logoUnderlineStyle = style({
-  width: "46px",
-  height: "1px",
+export const logoLineStyle = style({
+  position: "relative",
+  height: LINE,
   backgroundColor: themeContract.accent.slate,
+  "::before": {
+    content: '""',
+    position: "absolute",
+    left: 0,
+    top: 0,
+    width: "16%",
+    height: LINE,
+    backgroundColor: themeContract.accent.violet,
+  },
+  "::after": {
+    content: '""',
+    position: "absolute",
+    right: 0,
+    top: `-${LINE}`,
+    width: END,
+    height: END,
+    backgroundColor: themeContract.accent.cyan,
+  },
 });
