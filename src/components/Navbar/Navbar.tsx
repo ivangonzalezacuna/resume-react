@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
 import { Logo } from "../Logo";
-import { Sidebar } from "../Sidebar";
+import { MobileMenu } from "../MobileMenu";
 import { useActiveSection, SectionId } from "../../hooks/useActiveSection";
 import portfolio from "../../content/portfolio";
 import {
@@ -24,7 +24,7 @@ const NAV_LINKS: { label: string; id: SectionId }[] = [
 
 export const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
-  const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
   const activeSection = useActiveSection();
 
   useEffect(() => {
@@ -33,7 +33,7 @@ export const Navbar = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const closeSidebar = useCallback(() => setSidebarOpen(false), []);
+  const closeMenu = useCallback(() => setMenuOpen(false), []);
 
   return (
     <>
@@ -42,7 +42,7 @@ export const Navbar = () => {
         aria-label="Primary navigation"
       >
         <div className={navInner}>
-          <Logo onClose={() => setSidebarOpen(false)} />
+          <Logo onClose={() => setMenuOpen(false)} />
           <div className={navLinks}>
             {NAV_LINKS.map(({ label, id }) => (
               <a
@@ -76,11 +76,11 @@ export const Navbar = () => {
           </div>
           <button
             className={hamburgerButton}
-            aria-label={sidebarOpen ? "Close menu" : "Open menu"}
-            aria-expanded={sidebarOpen}
-            onClick={() => setSidebarOpen((v) => !v)}
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen((v) => !v)}
           >
-            {sidebarOpen ? (
+            {menuOpen ? (
               <FiX size={22} aria-hidden="true" />
             ) : (
               <FiMenu size={22} aria-hidden="true" />
@@ -88,9 +88,9 @@ export const Navbar = () => {
           </button>
         </div>
       </nav>
-      <Sidebar
-        isOpen={sidebarOpen}
-        close={closeSidebar}
+      <MobileMenu
+        isOpen={menuOpen}
+        close={closeMenu}
         activeSection={activeSection}
       />
     </>

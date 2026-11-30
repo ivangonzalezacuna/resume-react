@@ -1,14 +1,14 @@
 import { style, styleVariants } from "@vanilla-extract/css";
 import { themeContract } from "../../styles/theme.css";
 
-export const sidebarOverlay = style({
+export const menuOverlay = style({
   position: "fixed",
   inset: 0,
   zIndex: 98,
   backgroundColor: themeContract.surface.overlay,
 });
 
-const sidebarContainerBase = style({
+const menuContainerBase = style({
   position: "fixed",
   top: 0,
   right: 0,
@@ -33,18 +33,18 @@ const sidebarContainerBase = style({
   },
 });
 
-export const sidebarContainer = styleVariants({
-  open: [sidebarContainerBase, { transform: "translateX(0)" }],
-  closed: [sidebarContainerBase, { transform: "translateX(100%)" }],
+export const menuContainer = styleVariants({
+  open: [menuContainerBase, { transform: "translateX(0)" }],
+  closed: [menuContainerBase, { transform: "translateX(100%)" }],
 });
 
-export const sidebarNav = style({
+export const menuNav = style({
   display: "flex",
   flexDirection: "column",
   gap: 0,
 });
 
-const sidebarItemBase = style({
+const menuItemBase = style({
   textDecoration: "none",
   fontFamily: themeContract.font.narrative,
   fontSize: "18px",
@@ -57,7 +57,7 @@ const sidebarItemBase = style({
   },
 });
 
-export const sidebarItem = styleVariants({
-  active: [sidebarItemBase, { color: themeContract.accent.primary }],
-  inactive: [sidebarItemBase, { color: themeContract.text.muted }],
+export const menuItem = styleVariants({
+  active: [menuItemBase, { color: themeContract.accent.primary }],
+  inactive: [menuItemBase, { color: themeContract.text.muted }],
 });
