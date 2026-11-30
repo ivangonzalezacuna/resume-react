@@ -1,12 +1,13 @@
 import { style, styleVariants } from "@vanilla-extract/css";
 import { themeContract } from "../../styles/theme.css";
+import { NAV_HEIGHT } from "../../styles/layout";
 
 const navBase = style({
   position: "fixed",
   top: 0,
   left: 0,
   right: 0,
-  height: "64px",
+  height: NAV_HEIGHT,
   display: "flex",
   alignItems: "center",
   justifyContent: "center",

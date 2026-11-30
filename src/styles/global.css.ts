@@ -1,5 +1,6 @@
 import { globalStyle } from "@vanilla-extract/css";
 import { themeContract } from "./theme.css";
+import { NAV_HEIGHT } from "./layout";
 
 globalStyle("*, *::before, *::after", {
   margin: 0,
@@ -9,7 +10,7 @@ globalStyle("*, *::before, *::after", {
 
 globalStyle("html", {
   scrollBehavior: "smooth",
-  scrollPaddingTop: "64px",
+  scrollPaddingTop: NAV_HEIGHT,
   fontSize: "16px",
 });
 
