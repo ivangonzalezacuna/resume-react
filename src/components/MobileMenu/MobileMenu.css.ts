@@ -93,7 +93,6 @@ export const menuItem = styleVariants({
 // On short screens the auto margin collapses and they follow the links.
 export const menuFooter = style({
   display: "flex",
-  gap: "8px",
   marginTop: "auto",
   paddingTop: "24px",
 });
@@ -104,7 +103,7 @@ export const menuSocialLink = style({
   justifyContent: "center",
   width: "44px",
   height: "44px",
-  marginLeft: "-12px",
+  marginLeft: "-13px",
   color: themeContract.text.muted,
   transition: "color 0.2s ease",
   ":hover": {

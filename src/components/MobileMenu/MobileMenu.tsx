@@ -62,7 +62,7 @@ export const MobileMenu = ({
         rel="noopener noreferrer"
         aria-label="GitHub profile"
       >
-        <FiGithub size={20} aria-hidden="true" />
+        <FiGithub size={18} aria-hidden="true" />
       </a>
       <a
         className={menuSocialLink}
@@ -71,7 +71,7 @@ export const MobileMenu = ({
         rel="noopener noreferrer"
         aria-label="LinkedIn profile"
       >
-        <FiLinkedin size={20} aria-hidden="true" />
+        <FiLinkedin size={18} aria-hidden="true" />
       </a>
     </div>
   </nav>
