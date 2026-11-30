@@ -1,11 +1,5 @@
 import type { MouseEvent } from "react";
-import {
-  bracketStyle,
-  ivanTextStyle,
-  logoAnchorStyle,
-  logoUnderlineStyle,
-  logoWordStyle,
-} from "./Logo.css";
+import { logoAnchorStyle, logoLineStyle, logoNameStyle } from "./Logo.css";
 
 interface LogoProps {
   onClose?: () => void;
@@ -44,12 +38,8 @@ export const Logo = ({ onClose }: LogoProps) => {
       aria-label="Back to top"
       className={logoAnchorStyle}
     >
-      <div className={logoWordStyle}>
-        <span className={bracketStyle}>{"{"}</span>
-        <span className={ivanTextStyle}>ivan</span>
-        <span className={bracketStyle}>{"}"}</span>
-      </div>
-      <div className={logoUnderlineStyle} />
+      <span className={logoNameStyle}>IVÁN GONZÁLEZ</span>
+      <div className={logoLineStyle} aria-hidden="true" />
     </a>
   );
 };
