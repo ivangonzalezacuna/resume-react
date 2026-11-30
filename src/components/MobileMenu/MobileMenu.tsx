@@ -24,9 +24,6 @@ interface MobileMenuProps {
   activeSection: SectionId;
 }
 
-// A disclosure panel controlled by the navbar's menu button. It sits directly
-// below the header, so the header (logo and button) stays visible and usable.
-// Escape handling, scroll lock and inerting the page behind live in Navbar.
 export const MobileMenu = ({
   id,
   isOpen,

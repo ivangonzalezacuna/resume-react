@@ -4,8 +4,6 @@ import { DESKTOP_QUERY, NAV_HEIGHT } from "../../styles/layout";
 
 const SLIDE = "0.2s";
 
-// Fills the viewport below the header. It is below the navbar in the stacking
-// order (99 vs 100), so the header is never covered.
 const menuContainerBase = style({
   position: "fixed",
   top: NAV_HEIGHT,
@@ -21,7 +19,6 @@ const menuContainerBase = style({
   display: "flex",
   flexDirection: "column",
   backgroundColor: themeContract.surface.low,
-  // Short or landscape screens: scroll inside the menu, not the page behind it.
   overflowY: "auto",
   overscrollBehavior: "contain",
   padding:
@@ -33,14 +30,11 @@ const menuContainerBase = style({
   },
 });
 
-// The global reduced-motion reset loses to component transitions, so each state
-// opts out explicitly. With no transition, visibility flips immediately.
+// The global reduced-motion reset loses to component transitions.
 const reducedMotion = {
   "(prefers-reduced-motion: reduce)": { transition: "none" },
 };
 
-// Closed uses visibility (delayed until the fade ends) so the menu leaves the
-// accessibility tree and tab order as well as the screen.
 export const menuContainer = styleVariants({
   open: [
     menuContainerBase,
@@ -89,8 +83,6 @@ export const menuItem = styleVariants({
   inactive: [menuItemBase, { color: themeContract.text.muted }],
 });
 
-// Social links are hidden in the mobile header, so the menu carries them.
-// On short screens the auto margin collapses and they follow the links.
 export const menuFooter = style({
   display: "flex",
   marginTop: "auto",

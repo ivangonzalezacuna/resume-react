@@ -1,8 +1,7 @@
 import { style } from "@vanilla-extract/css";
 import { themeContract } from "../../styles/theme.css";
 
-// Name in wide capitals over one hairline: sand start, blue end.
-// The line takes its width from the name, so it scales with it.
+// Hairline under the name: sand start, blue end.
 const LINE = "1px";
 const END = "3px";
 

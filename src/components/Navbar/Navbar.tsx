@@ -26,9 +26,7 @@ const NAV_LINKS: { label: string; id: SectionId }[] = [
 
 const MENU_ID = "mobile-menu";
 
-// Everything outside the header and the menu. Marked inert while the menu is
-// open so keyboard focus and screen readers cannot reach content that the
-// menu is covering.
+// Made inert while the menu is open.
 const PAGE_CONTENT = "#main-content, footer, .skip-nav";
 
 export const Navbar = () => {
@@ -46,8 +44,7 @@ export const Navbar = () => {
 
   const closeMenu = useCallback(() => setMenuOpen(false), []);
 
-  // Logo click closes the menu and then moves focus to the page content, which
-  // is still inert until the close has been committed. Flush it first.
+  // Commit the close first: the logo moves focus into content that is still inert.
   const handleLogoClick = useCallback(() => {
     flushSync(() => setMenuOpen(false));
   }, []);
@@ -65,8 +62,6 @@ export const Navbar = () => {
       setMenuOpen(false);
       menuButtonRef.current?.focus();
     };
-    // The menu does not exist in the desktop layout, so close it rather than
-    // leave the page locked and the header solid after a resize or rotation.
     const desktop = window.matchMedia(DESKTOP_QUERY);
     const handleBreakpoint = (e: MediaQueryListEvent) => {
       if (e.matches) setMenuOpen(false);
