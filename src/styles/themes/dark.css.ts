@@ -9,14 +9,13 @@ export const darkTheme = createTheme(themeContract, {
     mid: "#1D2224",
     high: "#2B3134",
     overlay: "rgba(10,12,13,0.6)",
+    tag: "rgba(255,255,255,0.03)",
   },
   accent: {
     primary: "#2FD9F4",
     // reserved exclusively for the logo line start and the favicon — do not use elsewhere
     logoStart: "#8B5CF6",
-    teal: "#0D9488",
     primaryAlpha: "rgba(47,217,244,0.08)",
-    tealAlpha: "rgba(13,148,136,0.082)",
   },
   text: {
     primary: "#E6EDF3",

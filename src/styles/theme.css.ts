@@ -8,13 +8,12 @@ export const themeContract = createThemeContract({
     mid: null,
     high: null,
     overlay: null,
+    tag: null,
   },
   accent: {
     primary: null,
     logoStart: null,
-    teal: null,
     primaryAlpha: null,
-    tealAlpha: null,
   },
   text: {
     primary: null,
