@@ -46,6 +46,6 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "theme_color": "#0A0C0D",
-  "background_color": "#0A0C0D"
+  "theme_color": "#0C1824",
+  "background_color": "#0C1824"
 }

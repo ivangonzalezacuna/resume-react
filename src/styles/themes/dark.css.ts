@@ -1,32 +1,32 @@
 import { createTheme } from "@vanilla-extract/css";
 import { themeContract } from "../theme.css";
 
+// Ink & Denim. Text and accent colors reach at least 7:1 (WCAG AAA) on their surfaces.
 export const darkTheme = createTheme(themeContract, {
   surface: {
-    base: "#0A0C0D",
-    low: "#141819",
+    base: "#0C1824",
+    low: "#132232",
     // Reserved — not yet consumed
-    mid: "#1D2224",
-    high: "#2B3134",
-    overlay: "rgba(10,12,13,0.6)",
+    mid: "#19293B",
+    high: "#223348",
+    overlay: "rgba(12,24,36,0.6)",
+    tag: "rgba(255,255,255,0.03)",
+    glow: "rgba(146,181,228,0.07)",
   },
   accent: {
-    cyan: "#2FD9F4",
+    primary: "#92B5E4",
     // reserved exclusively for the logo line start and the favicon — do not use elsewhere
-    violet: "#8B5CF6",
-    teal: "#0D9488",
-    slate: "#444748",
-    cyanAlpha: "rgba(47,217,244,0.08)",
-    slateAlpha: "rgba(68,71,72,0.3)",
-    tealAlpha: "rgba(13,148,136,0.082)",
+    logoStart: "#C8B48C",
+    primaryAlpha: "rgba(146,181,228,0.1)",
   },
   text: {
-    primary: "#E6EDF3",
-    muted: "#A8B5CA",
+    primary: "#ECE9E3",
+    muted: "#AEBACA",
   },
   border: {
     subtle: "rgba(255,255,255,0.08)",
-    dotGrid: "#ffffff05",
+    line: "#29394C",
+    lineAlpha: "rgba(41,57,76,0.5)",
   },
   // Reserved — not yet consumed
   space: {

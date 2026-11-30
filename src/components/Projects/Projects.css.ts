@@ -30,7 +30,7 @@ export const projectGrid = style({
 
 export const card = style({
   padding: "1.5rem",
-  border: `1px solid ${themeContract.accent.slate}`,
+  border: `1px solid ${themeContract.border.line}`,
   borderRadius: "4px",
   backgroundColor: themeContract.surface.low,
   display: "flex",
@@ -53,7 +53,7 @@ export const projectTitle = style({
 export const projectTitleLink = style({
   fontSize: "16px",
   fontWeight: 700,
-  color: themeContract.accent.cyan,
+  color: themeContract.accent.primary,
   textDecoration: "none",
   margin: "0 0 6px 0",
   display: "inline-flex",
@@ -103,5 +103,5 @@ export const tagRow = style({
   gap: "6px",
   marginTop: "16px",
   paddingTop: "12px",
-  borderTop: `1px solid ${themeContract.accent.slate}`,
+  borderTop: `1px solid ${themeContract.border.line}`,
 });

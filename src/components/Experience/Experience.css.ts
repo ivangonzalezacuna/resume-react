@@ -19,7 +19,7 @@ export const sectionInner = style({
 export const card = style({
   padding: "1.5rem",
   marginTop: "1.5rem",
-  border: `1px solid ${themeContract.accent.slate}`,
+  border: `1px solid ${themeContract.border.line}`,
   borderRadius: "4px",
   backgroundColor: themeContract.surface.low,
 });
@@ -57,7 +57,7 @@ export const monoTag = style({
 
 export const roleDivider = style({
   border: "none",
-  borderTop: `1px solid ${themeContract.accent.slate}`,
+  borderTop: `1px solid ${themeContract.border.line}`,
   margin: "14px 0",
   opacity: 0.4,
 });
@@ -110,5 +110,5 @@ export const tagRow = style({
   gap: "6px",
   marginTop: "16px",
   paddingTop: "12px",
-  borderTop: `1px solid ${themeContract.accent.slate}`,
+  borderTop: `1px solid ${themeContract.border.line}`,
 });

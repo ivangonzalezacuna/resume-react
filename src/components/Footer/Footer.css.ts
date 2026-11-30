@@ -4,7 +4,7 @@ import { themeContract } from "../../styles/theme.css";
 export const footerContainer = style({
   width: "100%",
   backgroundColor: themeContract.surface.low,
-  borderTop: `1px solid ${themeContract.accent.slate}`,
+  borderTop: `1px solid ${themeContract.border.line}`,
 });
 
 export const footerInner = style({
@@ -64,6 +64,6 @@ export const footerLink = style({
   transition: "color 0.2s ease",
   cursor: "pointer",
   ":hover": {
-    color: themeContract.accent.cyan,
+    color: themeContract.accent.primary,
   },
 });

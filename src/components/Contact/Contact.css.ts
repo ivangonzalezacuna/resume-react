@@ -61,7 +61,7 @@ export const channelAnchor = style({
   color: themeContract.text.primary,
   transition: "color 0.2s ease",
   ":hover": {
-    color: themeContract.accent.cyan,
+    color: themeContract.accent.primary,
   },
   "@media": {
     "(min-width: 768px)": {
@@ -88,7 +88,7 @@ export const channelMeta = style({
   textTransform: "uppercase",
   selectors: {
     [`${channelAnchor}:hover &`]: {
-      color: themeContract.accent.cyan,
+      color: themeContract.accent.primary,
     },
   },
 });

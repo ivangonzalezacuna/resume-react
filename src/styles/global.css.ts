@@ -1,5 +1,6 @@
 import { globalStyle } from "@vanilla-extract/css";
 import { themeContract } from "./theme.css";
+import { NAV_HEIGHT } from "./layout";
 
 globalStyle("*, *::before, *::after", {
   margin: 0,
@@ -9,7 +10,7 @@ globalStyle("*, *::before, *::after", {
 
 globalStyle("html", {
   scrollBehavior: "smooth",
-  scrollPaddingTop: "64px",
+  scrollPaddingTop: NAV_HEIGHT,
   fontSize: "16px",
 });
 
@@ -23,8 +24,8 @@ globalStyle("html", {
 
 globalStyle("body", {
   backgroundColor: themeContract.surface.base,
-  backgroundImage: `radial-gradient(circle, ${themeContract.border.dotGrid} 1px, transparent 1px)`,
-  backgroundSize: "8px 8px",
+  backgroundImage: `radial-gradient(ellipse 80% 520px at 50% 0%, ${themeContract.surface.glow}, transparent 70%)`,
+  backgroundRepeat: "no-repeat",
   color: themeContract.text.primary,
   fontFamily: themeContract.font.narrative,
   lineHeight: 1.6,
@@ -45,7 +46,7 @@ globalStyle("a", {
 });
 
 globalStyle(":focus-visible", {
-  outline: `2px solid ${themeContract.accent.cyan}`,
+  outline: `2px solid ${themeContract.accent.primary}`,
   outlineOffset: "3px",
   borderRadius: "2px",
 });
@@ -53,9 +54,10 @@ globalStyle(":focus-visible", {
 globalStyle("*, *::before, *::after", {
   "@media": {
     "(prefers-reduced-motion: reduce)": {
-      animationDuration: "0.01ms",
-      animationIterationCount: 1,
-      transitionDuration: "0.01ms",
+      animationDuration: "0.01ms !important",
+      animationIterationCount: "1 !important",
+      transitionDuration: "0.01ms !important",
+      transitionDelay: "0s !important",
     },
   },
 });
@@ -78,8 +80,8 @@ globalStyle(".skip-nav:focus", {
   overflow: "visible",
   padding: "8px 16px",
   backgroundColor: themeContract.surface.base,
-  color: themeContract.accent.cyan,
-  border: `1px solid ${themeContract.accent.cyan}`,
+  color: themeContract.accent.primary,
+  border: `1px solid ${themeContract.accent.primary}`,
   borderRadius: "4px",
   fontSize: "14px",
   fontWeight: 500,

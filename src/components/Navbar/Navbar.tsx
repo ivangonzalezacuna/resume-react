@@ -1,8 +1,10 @@
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
+import { flushSync } from "react-dom";
 import { Logo } from "../Logo";
-import { Sidebar } from "../Sidebar";
+import { MobileMenu } from "../MobileMenu";
 import { useActiveSection, SectionId } from "../../hooks/useActiveSection";
 import portfolio from "../../content/portfolio";
+import { DESKTOP_QUERY } from "../../styles/layout";
 import {
   nav,
   navInner,
@@ -22,9 +24,14 @@ const NAV_LINKS: { label: string; id: SectionId }[] = [
   { label: "Contact", id: "contact" },
 ];
 
+const MENU_ID = "mobile-menu";
+
+// Made inert while the menu is open.
+const PAGE_CONTENT = "#main-content, footer, .skip-nav";
+
 export const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
-  const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
   const activeSection = useActiveSection();
 
   useEffect(() => {
@@ -33,16 +40,51 @@ export const Navbar = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const closeSidebar = useCallback(() => setSidebarOpen(false), []);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+
+  const closeMenu = useCallback(() => setMenuOpen(false), []);
+
+  // Commit the close first: the logo moves focus into content that is still inert.
+  const handleLogoClick = useCallback(() => {
+    flushSync(() => setMenuOpen(false));
+  }, []);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const pageContent = document.querySelectorAll(PAGE_CONTENT);
+    pageContent.forEach((el) => el.setAttribute("inert", ""));
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setMenuOpen(false);
+      menuButtonRef.current?.focus();
+    };
+    const desktop = window.matchMedia(DESKTOP_QUERY);
+    const handleBreakpoint = (e: MediaQueryListEvent) => {
+      if (e.matches) setMenuOpen(false);
+    };
+
+    document.addEventListener("keydown", handleKeyDown);
+    desktop.addEventListener("change", handleBreakpoint);
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      desktop.removeEventListener("change", handleBreakpoint);
+      pageContent.forEach((el) => el.removeAttribute("inert"));
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [menuOpen]);
 
   return (
     <>
       <nav
-        className={nav[scrolled ? "scrolled" : "default"]}
+        className={nav[scrolled || menuOpen ? "solid" : "default"]}
         aria-label="Primary navigation"
       >
         <div className={navInner}>
-          <Logo onClose={() => setSidebarOpen(false)} />
+          <Logo onClose={handleLogoClick} />
           <div className={navLinks}>
             {NAV_LINKS.map(({ label, id }) => (
               <a
@@ -75,12 +117,14 @@ export const Navbar = () => {
             </a>
           </div>
           <button
+            ref={menuButtonRef}
             className={hamburgerButton}
-            aria-label={sidebarOpen ? "Close menu" : "Open menu"}
-            aria-expanded={sidebarOpen}
-            onClick={() => setSidebarOpen((v) => !v)}
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={menuOpen}
+            aria-controls={MENU_ID}
+            onClick={() => setMenuOpen((v) => !v)}
           >
-            {sidebarOpen ? (
+            {menuOpen ? (
               <FiX size={22} aria-hidden="true" />
             ) : (
               <FiMenu size={22} aria-hidden="true" />
@@ -88,9 +132,10 @@ export const Navbar = () => {
           </button>
         </div>
       </nav>
-      <Sidebar
-        isOpen={sidebarOpen}
-        close={closeSidebar}
+      <MobileMenu
+        id={MENU_ID}
+        isOpen={menuOpen}
+        close={closeMenu}
         activeSection={activeSection}
       />
     </>
