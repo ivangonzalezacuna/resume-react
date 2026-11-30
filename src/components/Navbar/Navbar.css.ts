@@ -61,7 +61,7 @@ export const navLinks = style({
 const navItemBase = style({
   textDecoration: "none",
   fontFamily: themeContract.font.narrative,
-  fontSize: "14px",
+  fontSize: "14.25px",
   fontWeight: 500,
   transition: "color 0.2s ease",
   cursor: "pointer",

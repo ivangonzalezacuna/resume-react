@@ -28,6 +28,7 @@ globalStyle("body", {
   backgroundRepeat: "no-repeat",
   color: themeContract.text.primary,
   fontFamily: themeContract.font.narrative,
+  fontWeight: 450,
   lineHeight: 1.6,
   WebkitFontSmoothing: "antialiased",
   MozOsxFontSmoothing: "grayscale",

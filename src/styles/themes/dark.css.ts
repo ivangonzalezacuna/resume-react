@@ -37,8 +37,8 @@ export const darkTheme = createTheme(themeContract, {
     xl: "48px",
   },
   font: {
-    narrative: "'Plus Jakarta Sans Variable', sans-serif",
-    technical: "'JetBrains Mono Variable', monospace",
-    display: "'Space Grotesk Variable', sans-serif",
+    narrative: "'Geist Variable', system-ui, sans-serif",
+    technical: "'Geist Mono Variable', ui-monospace, monospace",
+    display: "'Geist Variable', system-ui, sans-serif",
   },
 });

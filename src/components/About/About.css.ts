@@ -23,7 +23,7 @@ export const bioBlock = style({
 
 export const bioParagraph = style({
   fontFamily: themeContract.font.narrative,
-  fontSize: "16px",
+  fontSize: "16.25px",
   lineHeight: 1.75,
   color: themeContract.text.primary,
   margin: 0,
@@ -104,7 +104,7 @@ export const metaColumn = style({
 
 export const monoTag = style({
   fontFamily: themeContract.font.technical,
-  fontSize: "12px",
+  fontSize: "12.5px",
   color: themeContract.text.muted,
   letterSpacing: "0.02em",
   whiteSpace: "nowrap",
@@ -118,7 +118,7 @@ export const descriptionList = style({
 
 export const descriptionItem = style({
   fontFamily: themeContract.font.narrative,
-  fontSize: "14px",
+  fontSize: "14.25px",
   color: themeContract.text.primary,
   lineHeight: 1.65,
   marginBottom: "4px",
@@ -164,7 +164,7 @@ export const languageName = style({
 
 export const proficiencyTag = style({
   fontFamily: themeContract.font.technical,
-  fontSize: "12px",
+  fontSize: "12.5px",
   color: themeContract.text.muted,
   letterSpacing: "0.02em",
 });

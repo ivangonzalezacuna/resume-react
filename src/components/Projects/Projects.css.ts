@@ -77,7 +77,7 @@ globalStyle(`${projectTitleLink}:hover svg`, {
 });
 
 export const summary = style({
-  fontSize: "14px",
+  fontSize: "14.25px",
   color: themeContract.text.muted,
   lineHeight: 1.65,
   margin: "0 0 12px 0",
@@ -91,7 +91,7 @@ export const highlightList = style({
 });
 
 export const highlightItem = style({
-  fontSize: "13px",
+  fontSize: "13.25px",
   color: themeContract.text.primary,
   lineHeight: 1.6,
   marginBottom: "4px",

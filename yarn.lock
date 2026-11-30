@@ -520,24 +520,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/jetbrains-mono@npm:^5.3.0":
+"@fontsource-variable/geist-mono@npm:^5.3.0":
   version: 5.3.0
-  resolution: "@fontsource-variable/jetbrains-mono@npm:5.3.0"
-  checksum: 10c0/ba983321b530a56696b12390a377c79a962376a33359eeda37c9a2141450802e0b630e6c232d90aab0281179e623d01c77d1bc8059ce595fe865fbc6d6022ffb
+  resolution: "@fontsource-variable/geist-mono@npm:5.3.0"
+  checksum: 10c0/21a4097b3ccce08cbc181199f68a9193adc17d997ef8d883eab7565c6d79a82b2f8d7656f32f97b66f1f0b4ebba78a1a822c6318d55e0c5f572d74683ab036ee
   languageName: node
   linkType: hard
 
-"@fontsource-variable/plus-jakarta-sans@npm:^5.3.0":
+"@fontsource-variable/geist@npm:^5.3.0":
   version: 5.3.0
-  resolution: "@fontsource-variable/plus-jakarta-sans@npm:5.3.0"
-  checksum: 10c0/ab1a3e2f50a0d8b0c1e3549188a8b178a6fe56628cf473bf50a9df96d90af5b7678691f53cf6eefa25b4317ba2d3af3d84a13e9d72518e6c40b7bcf84afffa2b
-  languageName: node
-  linkType: hard
-
-"@fontsource-variable/space-grotesk@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource-variable/space-grotesk@npm:5.3.0"
-  checksum: 10c0/5b92b6c2878be04996caf1785bb7b0920e33c097da1d0c3568355a33a63797c809c1f3b14d19711561129cb2273f1c81adadadd8e6af6165b8f70310a0923189
+  resolution: "@fontsource-variable/geist@npm:5.3.0"
+  checksum: 10c0/6b1d1d249643377c885d040769bf0964f242e8d03c4470535329ad4eed3d30a8134fea0d45c0b99b8069924a1f506a3bcb5b8d9cea77b7b5234dc7dd57371842
   languageName: node
   linkType: hard
 
@@ -2653,9 +2646,8 @@ __metadata:
   resolution: "ivangonzalez-resume@workspace:."
   dependencies:
     "@eslint/js": "npm:^10.0.1"
-    "@fontsource-variable/jetbrains-mono": "npm:^5.3.0"
-    "@fontsource-variable/plus-jakarta-sans": "npm:^5.3.0"
-    "@fontsource-variable/space-grotesk": "npm:^5.3.0"
+    "@fontsource-variable/geist": "npm:^5.3.0"
+    "@fontsource-variable/geist-mono": "npm:^5.3.0"
     "@types/react": "npm:^19.3.1"
     "@types/react-dom": "npm:^19.3.0"
     "@vanilla-extract/css": "npm:^1.21.3"
