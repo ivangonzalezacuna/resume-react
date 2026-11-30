@@ -20,7 +20,7 @@ export const darkTheme = createTheme(themeContract, {
   accent: {
     primary: "#92B5E4",
     // reserved exclusively for the logo line start and the favicon — do not use elsewhere
-    logoStart: "#8B5CF6",
+    logoStart: "#C8B48C",
     primaryAlpha: "rgba(146,181,228,0.1)",
   },
   text: {
