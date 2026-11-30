@@ -40,7 +40,7 @@ export const categoryColumn = style({
 
 export const categoryHeader = style({
   fontFamily: themeContract.font.technical,
-  fontSize: "11px",
+  fontSize: "11.5px",
   fontWeight: 500,
   textTransform: "uppercase",
   letterSpacing: "0.1em",

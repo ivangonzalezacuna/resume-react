@@ -9,7 +9,7 @@ export const techTagStyle = style({
   border: `1px solid ${themeContract.border.line}`,
   borderRadius: "2px",
   fontFamily: themeContract.font.technical,
-  fontSize: "12px",
+  fontSize: "12.5px",
   color: themeContract.text.muted,
   lineHeight: 1.4,
 });

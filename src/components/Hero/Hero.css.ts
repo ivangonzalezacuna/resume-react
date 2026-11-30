@@ -49,16 +49,16 @@ export const leftBlock = style({
 export const heroName = style({
   fontFamily: themeContract.font.display,
   fontSize: "clamp(2.2rem, 5vw, 3.5rem)",
-  fontWeight: 600,
+  fontWeight: 620,
   color: themeContract.text.primary,
   lineHeight: 1.1,
-  letterSpacing: "-0.01em",
+  letterSpacing: "-0.015em",
   margin: 0,
 });
 
 export const heroRole = style({
   fontFamily: themeContract.font.technical,
-  fontSize: "0.8rem",
+  fontSize: "0.83rem",
   fontWeight: 500,
   color: themeContract.text.muted,
   textTransform: "uppercase",
@@ -68,7 +68,7 @@ export const heroRole = style({
 
 export const heroSummary = style({
   fontFamily: themeContract.font.narrative,
-  fontSize: "1rem",
+  fontSize: "1.0156rem",
   fontWeight: 400,
   color: themeContract.text.muted,
   lineHeight: 1.7,

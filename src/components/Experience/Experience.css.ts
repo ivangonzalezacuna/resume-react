@@ -50,7 +50,7 @@ export const metaRow = style({
 
 export const monoTag = style({
   fontFamily: themeContract.font.technical,
-  fontSize: "12px",
+  fontSize: "12.5px",
   color: themeContract.text.muted,
   letterSpacing: "0.02em",
 });
@@ -87,7 +87,7 @@ export const roleTitle = style({
 
 export const roleDuration = style({
   fontFamily: themeContract.font.technical,
-  fontSize: "12px",
+  fontSize: "12.5px",
   color: themeContract.text.muted,
 });
 
@@ -98,7 +98,7 @@ export const descriptionList = style({
 });
 
 export const descriptionItem = style({
-  fontSize: "14px",
+  fontSize: "14.25px",
   color: themeContract.text.primary,
   lineHeight: 1.65,
   marginBottom: "4px",

@@ -82,7 +82,7 @@ export const channelName = style({
 
 export const channelMeta = style({
   fontFamily: themeContract.font.technical,
-  fontSize: "0.75rem",
+  fontSize: "0.78rem",
   color: themeContract.text.muted,
   letterSpacing: "0.08em",
   textTransform: "uppercase",

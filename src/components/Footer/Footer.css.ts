@@ -54,7 +54,7 @@ export const footerRight = style({
 export const copyrightText = style({
   color: themeContract.text.muted,
   fontFamily: themeContract.font.technical,
-  fontSize: "12px",
+  fontSize: "12.5px",
 });
 
 export const footerLink = style({
