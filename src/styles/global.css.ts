@@ -24,8 +24,8 @@ globalStyle("html", {
 
 globalStyle("body", {
   backgroundColor: themeContract.surface.base,
-  backgroundImage: `radial-gradient(circle, ${themeContract.border.dotGrid} 1px, transparent 1px)`,
-  backgroundSize: "8px 8px",
+  backgroundImage: `radial-gradient(ellipse 80% 520px at 50% 0%, ${themeContract.surface.glow}, transparent 70%)`,
+  backgroundRepeat: "no-repeat",
   color: themeContract.text.primary,
   fontFamily: themeContract.font.narrative,
   lineHeight: 1.6,

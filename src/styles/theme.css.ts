@@ -9,6 +9,7 @@ export const themeContract = createThemeContract({
     high: null,
     overlay: null,
     tag: null,
+    glow: null,
   },
   accent: {
     primary: null,
@@ -21,7 +22,6 @@ export const themeContract = createThemeContract({
   },
   border: {
     subtle: null,
-    dotGrid: null,
     line: null,
     lineAlpha: null,
   },
