@@ -1,6 +1,6 @@
 import { style, styleVariants } from "@vanilla-extract/css";
 import { themeContract } from "../../styles/theme.css";
-import { NAV_HEIGHT } from "../../styles/layout";
+import { DESKTOP_QUERY, NAV_HEIGHT } from "../../styles/layout";
 
 const navBase = style({
   position: "fixed",
@@ -23,7 +23,7 @@ export const nav = styleVariants({
       borderBottom: "1px solid transparent",
     },
   ],
-  scrolled: [
+  solid: [
     navBase,
     {
       backgroundColor: themeContract.surface.low,
@@ -41,7 +41,7 @@ export const navInner = style({
   maxWidth: "1200px",
   padding: "0 24px",
   "@media": {
-    "(min-width: 768px)": {
+    [DESKTOP_QUERY]: {
       padding: "0 48px",
     },
   },
@@ -51,7 +51,7 @@ export const navLinks = style({
   display: "none",
   gap: "32px",
   "@media": {
-    "(min-width: 768px)": {
+    [DESKTOP_QUERY]: {
       display: "flex",
       alignItems: "center",
     },
@@ -80,7 +80,7 @@ export const socialLinks = style({
   gap: "16px",
   alignItems: "center",
   "@media": {
-    "(min-width: 768px)": {
+    [DESKTOP_QUERY]: {
       display: "flex",
     },
   },
@@ -104,9 +104,13 @@ export const hamburgerButton = style({
   border: "none",
   cursor: "pointer",
   color: themeContract.text.primary,
-  padding: "4px",
+  // 44px touch target; the negative margin keeps the icon on the content gutter.
+  width: "44px",
+  height: "44px",
+  marginRight: "-11px",
+  padding: 0,
   "@media": {
-    "(min-width: 768px)": {
+    [DESKTOP_QUERY]: {
       display: "none",
     },
   },
