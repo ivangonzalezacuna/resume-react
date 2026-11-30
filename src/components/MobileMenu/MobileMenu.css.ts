@@ -30,11 +30,6 @@ const menuContainerBase = style({
   },
 });
 
-// The global reduced-motion reset loses to component transitions.
-const reducedMotion = {
-  "(prefers-reduced-motion: reduce)": { transition: "none" },
-};
-
 export const menuContainer = styleVariants({
   open: [
     menuContainerBase,
@@ -43,7 +38,6 @@ export const menuContainer = styleVariants({
       transform: "translateY(0)",
       visibility: "visible",
       transition: `opacity ${SLIDE} ease, transform ${SLIDE} ease, visibility 0s`,
-      "@media": reducedMotion,
     },
   ],
   closed: [
@@ -54,7 +48,6 @@ export const menuContainer = styleVariants({
       visibility: "hidden",
       pointerEvents: "none",
       transition: `opacity ${SLIDE} ease, transform ${SLIDE} ease, visibility 0s linear ${SLIDE}`,
-      "@media": reducedMotion,
     },
   ],
 });
