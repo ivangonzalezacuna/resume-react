@@ -11,13 +11,11 @@ export const darkTheme = createTheme(themeContract, {
     overlay: "rgba(10,12,13,0.6)",
   },
   accent: {
-    cyan: "#2FD9F4",
+    primary: "#2FD9F4",
     // reserved exclusively for the logo line start and the favicon — do not use elsewhere
-    violet: "#8B5CF6",
+    logoStart: "#8B5CF6",
     teal: "#0D9488",
-    slate: "#444748",
-    cyanAlpha: "rgba(47,217,244,0.08)",
-    slateAlpha: "rgba(68,71,72,0.3)",
+    primaryAlpha: "rgba(47,217,244,0.08)",
     tealAlpha: "rgba(13,148,136,0.082)",
   },
   text: {
@@ -27,6 +25,8 @@ export const darkTheme = createTheme(themeContract, {
   border: {
     subtle: "rgba(255,255,255,0.08)",
     dotGrid: "#ffffff05",
+    line: "#444748",
+    lineAlpha: "rgba(68,71,72,0.3)",
   },
   // Reserved — not yet consumed
   space: {

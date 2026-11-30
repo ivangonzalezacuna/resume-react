@@ -20,7 +20,7 @@ const sidebarContainerBase = style({
     },
   },
   backgroundColor: themeContract.surface.low,
-  borderLeft: `1px solid ${themeContract.accent.slate}`,
+  borderLeft: `1px solid ${themeContract.border.line}`,
   zIndex: 99,
   display: "flex",
   flexDirection: "column",
@@ -58,6 +58,6 @@ const sidebarItemBase = style({
 });
 
 export const sidebarItem = styleVariants({
-  active: [sidebarItemBase, { color: themeContract.accent.cyan }],
+  active: [sidebarItemBase, { color: themeContract.accent.primary }],
   inactive: [sidebarItemBase, { color: themeContract.text.muted }],
 });

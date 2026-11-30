@@ -20,10 +20,10 @@ export const hrefBtnStyle = styleVariants({
   primary: [
     base,
     {
-      color: themeContract.accent.cyan,
-      border: `1px solid ${themeContract.accent.cyan}`,
+      color: themeContract.accent.primary,
+      border: `1px solid ${themeContract.accent.primary}`,
       ":hover": {
-        background: themeContract.accent.cyanAlpha,
+        background: themeContract.accent.primaryAlpha,
       },
     },
   ],
@@ -31,9 +31,9 @@ export const hrefBtnStyle = styleVariants({
     base,
     {
       color: themeContract.text.muted,
-      border: `1px solid ${themeContract.accent.slate}`,
+      border: `1px solid ${themeContract.border.line}`,
       ":hover": {
-        background: themeContract.accent.slateAlpha,
+        background: themeContract.border.lineAlpha,
         color: themeContract.text.primary,
       },
     },

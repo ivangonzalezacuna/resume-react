@@ -33,7 +33,7 @@ export const skillsGrid = style({
 
 export const categoryColumn = style({
   padding: "1rem",
-  border: `1px solid ${themeContract.accent.slate}`,
+  border: `1px solid ${themeContract.border.line}`,
   borderRadius: "4px",
   backgroundColor: themeContract.surface.low,
 });

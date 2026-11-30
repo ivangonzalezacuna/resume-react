@@ -27,7 +27,7 @@ export const nav = styleVariants({
     {
       backgroundColor: themeContract.surface.low,
       backdropFilter: "blur(8px)",
-      borderBottom: `1px solid ${themeContract.accent.slate}`,
+      borderBottom: `1px solid ${themeContract.border.line}`,
     },
   ],
 });
@@ -71,7 +71,7 @@ const navItemBase = style({
 
 export const navItem = styleVariants({
   default: [navItemBase, { color: themeContract.text.muted }],
-  active: [navItemBase, { color: themeContract.accent.cyan }],
+  active: [navItemBase, { color: themeContract.accent.primary }],
 });
 
 export const socialLinks = style({
@@ -91,7 +91,7 @@ export const socialLink = style({
   alignItems: "center",
   transition: "color 0.2s ease",
   ":hover": {
-    color: themeContract.accent.cyan,
+    color: themeContract.accent.primary,
   },
 });
 

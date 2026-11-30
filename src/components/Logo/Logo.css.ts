@@ -34,7 +34,7 @@ export const logoNameStyle = style({
 export const logoLineStyle = style({
   position: "relative",
   height: LINE,
-  backgroundColor: themeContract.accent.slate,
+  backgroundColor: themeContract.border.line,
   "::before": {
     content: '""',
     position: "absolute",
@@ -42,7 +42,7 @@ export const logoLineStyle = style({
     top: 0,
     width: "16%",
     height: LINE,
-    backgroundColor: themeContract.accent.violet,
+    backgroundColor: themeContract.accent.logoStart,
   },
   "::after": {
     content: '""',
@@ -51,6 +51,6 @@ export const logoLineStyle = style({
     top: `-${LINE}`,
     width: END,
     height: END,
-    backgroundColor: themeContract.accent.cyan,
+    backgroundColor: themeContract.accent.primary,
   },
 });

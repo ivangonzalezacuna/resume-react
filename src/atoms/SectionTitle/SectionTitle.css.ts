@@ -13,5 +13,5 @@ export const titleStyle = style({
   color: themeContract.text.primary,
   margin: 0,
   paddingBottom: "16px",
-  borderBottom: `1px solid ${themeContract.accent.slate}`,
+  borderBottom: `1px solid ${themeContract.border.line}`,
 });

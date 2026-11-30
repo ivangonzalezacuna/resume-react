@@ -45,7 +45,7 @@ globalStyle("a", {
 });
 
 globalStyle(":focus-visible", {
-  outline: `2px solid ${themeContract.accent.cyan}`,
+  outline: `2px solid ${themeContract.accent.primary}`,
   outlineOffset: "3px",
   borderRadius: "2px",
 });
@@ -78,8 +78,8 @@ globalStyle(".skip-nav:focus", {
   overflow: "visible",
   padding: "8px 16px",
   backgroundColor: themeContract.surface.base,
-  color: themeContract.accent.cyan,
-  border: `1px solid ${themeContract.accent.cyan}`,
+  color: themeContract.accent.primary,
+  border: `1px solid ${themeContract.accent.primary}`,
   borderRadius: "4px",
   fontSize: "14px",
   fontWeight: 500,

@@ -50,13 +50,13 @@ export const subHeading = style({
   color: themeContract.text.primary,
   margin: "0 0 16px 0",
   paddingBottom: "8px",
-  borderBottom: `1px solid ${themeContract.accent.slate}`,
+  borderBottom: `1px solid ${themeContract.border.line}`,
 });
 
 export const card = style({
   padding: "1.25rem",
   marginTop: "12px",
-  border: `1px solid ${themeContract.accent.slate}`,
+  border: `1px solid ${themeContract.border.line}`,
   borderRadius: "4px",
   backgroundColor: themeContract.surface.low,
   selectors: {
@@ -130,7 +130,7 @@ export const tagRow = style({
   gap: "6px",
   marginTop: "12px",
   paddingTop: "10px",
-  borderTop: `1px solid ${themeContract.accent.slate}`,
+  borderTop: `1px solid ${themeContract.border.line}`,
 });
 
 export const languageList = style({
@@ -144,7 +144,7 @@ export const languageItem = style({
   flexDirection: "column",
   gap: "4px",
   padding: "14px 0",
-  borderBottom: `1px solid ${themeContract.accent.slate}`,
+  borderBottom: `1px solid ${themeContract.border.line}`,
   selectors: {
     "&:first-child": {
       paddingTop: 0,

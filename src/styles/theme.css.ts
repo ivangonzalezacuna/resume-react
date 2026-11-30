@@ -10,12 +10,10 @@ export const themeContract = createThemeContract({
     overlay: null,
   },
   accent: {
-    cyan: null,
-    violet: null,
+    primary: null,
+    logoStart: null,
     teal: null,
-    slate: null,
-    cyanAlpha: null,
-    slateAlpha: null,
+    primaryAlpha: null,
     tealAlpha: null,
   },
   text: {
@@ -25,6 +23,8 @@ export const themeContract = createThemeContract({
   border: {
     subtle: null,
     dotGrid: null,
+    line: null,
+    lineAlpha: null,
   },
   // Reserved — not yet consumed
   space: {
