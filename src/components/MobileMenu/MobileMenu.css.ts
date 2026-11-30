@@ -88,3 +88,29 @@ export const menuItem = styleVariants({
   active: [menuItemBase, { color: themeContract.accent.primary }],
   inactive: [menuItemBase, { color: themeContract.text.muted }],
 });
+
+// Social links are hidden in the mobile header, so the menu carries them.
+// On short screens the auto margin collapses and they follow the links.
+export const menuFooter = style({
+  display: "flex",
+  gap: "8px",
+  marginTop: "auto",
+  paddingTop: "24px",
+});
+
+export const menuSocialLink = style({
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "center",
+  width: "44px",
+  height: "44px",
+  marginLeft: "-12px",
+  color: themeContract.text.muted,
+  transition: "color 0.2s ease",
+  ":hover": {
+    color: themeContract.accent.primary,
+  },
+  selectors: {
+    "&:not(:first-child)": { marginLeft: 0 },
+  },
+});

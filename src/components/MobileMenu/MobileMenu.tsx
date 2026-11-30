@@ -1,5 +1,13 @@
+import { FiGithub, FiLinkedin } from "react-icons/fi";
 import { SectionId } from "../../hooks/useActiveSection";
-import { menuContainer, menuNav, menuItem } from "./MobileMenu.css";
+import portfolio from "../../content/portfolio";
+import {
+  menuContainer,
+  menuNav,
+  menuItem,
+  menuFooter,
+  menuSocialLink,
+} from "./MobileMenu.css";
 
 const NAV_LINKS: { label: string; id: SectionId }[] = [
   { label: "Experience", id: "experience" },
@@ -25,12 +33,13 @@ export const MobileMenu = ({
   close,
   activeSection,
 }: MobileMenuProps) => (
-  <div
+  <nav
     id={id}
     className={menuContainer[isOpen ? "open" : "closed"]}
+    aria-label="Mobile navigation"
     inert={!isOpen || undefined}
   >
-    <nav className={menuNav} aria-label="Mobile navigation">
+    <div className={menuNav}>
       {NAV_LINKS.map(({ label, id: sectionId }) => (
         <a
           key={sectionId}
@@ -44,6 +53,26 @@ export const MobileMenu = ({
           {label}
         </a>
       ))}
-    </nav>
-  </div>
+    </div>
+    <div className={menuFooter}>
+      <a
+        className={menuSocialLink}
+        href={portfolio.social.github}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="GitHub profile"
+      >
+        <FiGithub size={20} aria-hidden="true" />
+      </a>
+      <a
+        className={menuSocialLink}
+        href={portfolio.social.linkedin}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="LinkedIn profile"
+      >
+        <FiLinkedin size={20} aria-hidden="true" />
+      </a>
+    </div>
+  </nav>
 );
