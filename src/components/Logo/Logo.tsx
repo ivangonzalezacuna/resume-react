@@ -35,7 +35,7 @@ export const Logo = ({ onClose }: LogoProps) => {
     <a
       href={url.href}
       onClick={handleClick}
-      aria-label="Back to top"
+      aria-label="Iván González, back to top"
       className={logoAnchorStyle}
     >
       <span className={logoNameStyle}>IVÁN GONZÁLEZ</span>
