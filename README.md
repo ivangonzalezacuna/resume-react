@@ -40,14 +40,16 @@ yarn preview
 | `yarn preview`      | Serve the production build locally            |
 | `yarn check`        | Type-check, lint, and format-check (no build) |
 | `yarn ci`           | Full gate — `check` plus a production build   |
-| `yarn lint`         | Run ESLint                                    |
-| `yarn lint:fix`     | Auto-fix ESLint issues                        |
+| `yarn lint`         | Run Oxlint                                    |
+| `yarn lint:fix`     | Auto-fix Oxlint issues                        |
 | `yarn format`       | Auto-format with Prettier                     |
 | `yarn format:check` | Check formatting with Prettier                |
 
-ESLint and Prettier run separately. Use `yarn format` for formatting fixes;
-`yarn check` runs both checks. ESLint uses type-aware rules for TypeScript
-files in `src`. Pull requests also run a blocking dependency review.
+Oxlint and Prettier run separately. Use `yarn format` for formatting fixes;
+`yarn check` runs both checks. Oxlint uses its default rules and fails on
+warnings, excluding the bundled Yarn release. These rules differ from the
+previous type-aware ESLint and React rules; TypeScript still runs separately for
+type-checking. Pull requests also run a blocking dependency review.
 
 ## Features
 
