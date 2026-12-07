@@ -37,14 +37,7 @@ const portfolio = {
           ],
         },
       ],
-      technologies: [
-        "Go",
-        "CI/CD",
-        "ArgoCD",
-        "Kubernetes",
-        "Datadog",
-        "Claude Code",
-      ],
+      technologies: ["Go", "CI/CD", "ArgoCD", "Kubernetes", "Datadog", "Claude Code"],
     },
     {
       company: "Spreadgroup",
@@ -192,13 +185,7 @@ const portfolio = {
     },
     {
       category: "Observability",
-      technologies: [
-        "Datadog",
-        "Grafana",
-        "Prometheus",
-        "Elasticsearch",
-        "Kibana",
-      ],
+      technologies: ["Datadog", "Grafana", "Prometheus", "Elasticsearch", "Kibana"],
     },
     {
       category: "Data",

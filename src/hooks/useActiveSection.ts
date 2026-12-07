@@ -1,13 +1,6 @@
 import { useState, useEffect } from "react";
 
-const SECTIONS = [
-  "hero",
-  "experience",
-  "projects",
-  "skills",
-  "about",
-  "contact",
-] as const;
+const SECTIONS = ["hero", "experience", "projects", "skills", "about", "contact"] as const;
 
 export type SectionId = (typeof SECTIONS)[number];
 

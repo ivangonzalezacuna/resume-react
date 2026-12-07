@@ -132,12 +132,7 @@ export const Navbar = () => {
           </button>
         </div>
       </nav>
-      <MobileMenu
-        id={MENU_ID}
-        isOpen={menuOpen}
-        close={closeMenu}
-        activeSection={activeSection}
-      />
+      <MobileMenu id={MENU_ID} isOpen={menuOpen} close={closeMenu} activeSection={activeSection} />
     </>
   );
 };

@@ -45,11 +45,7 @@ const App = () => {
       <LazyMotion features={domAnimation}>
         <MotionConfig reducedMotion="user">
           <Navbar />
-          <main
-            id="main-content"
-            tabIndex={-1}
-            style={{ width: "100%", minHeight: "100dvh" }}
-          >
+          <main id="main-content" tabIndex={-1} style={{ width: "100%", minHeight: "100dvh" }}>
             <Hero />
             <Experience />
             <Projects />

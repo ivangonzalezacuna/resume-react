@@ -18,9 +18,7 @@ export const Footer = () => {
       <div className={footerInner}>
         <div className={footerLeft}>
           <Logo />
-          <small className={copyrightText}>
-            &copy; {year} Iván González Acuña
-          </small>
+          <small className={copyrightText}>&copy; {year} Iván González Acuña</small>
         </div>
         <div className={footerRight}>
           <a

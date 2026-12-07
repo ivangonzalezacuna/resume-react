@@ -24,11 +24,7 @@ import {
 
 export const About = () => {
   return (
-    <section
-      id="about"
-      className={aboutSection}
-      aria-labelledby="about-heading"
-    >
+    <section id="about" className={aboutSection} aria-labelledby="about-heading">
       <div className={sectionInner}>
         <SectionTitle title="About" id="about-heading" />
         <div className={bioBlock}>

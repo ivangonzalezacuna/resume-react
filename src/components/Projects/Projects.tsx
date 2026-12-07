@@ -19,11 +19,7 @@ import {
 
 export const Projects = () => {
   return (
-    <section
-      id="projects"
-      className={projectsSection}
-      aria-labelledby="projects-heading"
-    >
+    <section id="projects" className={projectsSection} aria-labelledby="projects-heading">
       <div className={sectionInner}>
         <SectionTitle title="Projects" id="projects-heading" />
         <div className={projectGrid}>
