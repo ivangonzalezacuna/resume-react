@@ -6,9 +6,7 @@ import App from "./App";
 
 document.documentElement.classList.add(darkTheme);
 
-const root = ReactDOM.createRoot(
-  document.getElementById("root") as HTMLElement,
-);
+const root = ReactDOM.createRoot(document.getElementById("root") as HTMLElement);
 root.render(
   <StrictMode>
     <App />

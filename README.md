@@ -42,14 +42,16 @@ yarn preview
 | `yarn ci`           | Full gate — `check` plus a production build   |
 | `yarn lint`         | Run Oxlint                                    |
 | `yarn lint:fix`     | Auto-fix Oxlint issues                        |
-| `yarn format`       | Auto-format with Prettier                     |
-| `yarn format:check` | Check formatting with Prettier                |
+| `yarn format`       | Auto-format with Oxfmt                        |
+| `yarn format:check` | Check formatting with Oxfmt                   |
 
-Oxlint and Prettier run separately. Use `yarn format` for formatting fixes;
+Oxlint and Oxfmt run separately. Use `yarn format` for formatting fixes;
 `yarn check` runs both checks. Oxlint uses its default rules and fails on
 warnings, excluding the bundled Yarn release. These rules differ from the
 previous type-aware ESLint and React rules; TypeScript still runs separately for
-type-checking. Pull requests also run a blocking dependency review.
+type-checking. Oxfmt uses its default formatting, ignoring generated build
+output and the bundled Yarn release. Pull requests also run a blocking
+dependency review.
 
 ## Features
 

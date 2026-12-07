@@ -39,11 +39,7 @@ const channels: Channel[] = [
 
 export const Contact = () => {
   return (
-    <section
-      id="contact"
-      className={contactSection}
-      aria-labelledby="contact-heading"
-    >
+    <section id="contact" className={contactSection} aria-labelledby="contact-heading">
       <div className={sectionInner}>
         <SectionTitle title="Contact" id="contact-heading" />
         <m.p
@@ -53,8 +49,8 @@ export const Contact = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.5, ease: "easeOut" }}
         >
-          Seeking platform engineering challenges or internal tool design
-          opportunities. Drop a direct message across preferred channels.
+          Seeking platform engineering challenges or internal tool design opportunities. Drop a
+          direct message across preferred channels.
         </m.p>
         <ul className={linkList}>
           {channels.map((channel, i) => {
@@ -74,11 +70,7 @@ export const Contact = () => {
                     href={channel.href}
                     target={isExternal ? "_blank" : undefined}
                     rel={isExternal ? "noopener noreferrer" : undefined}
-                    aria-label={
-                      isExternal
-                        ? `${channel.label} (opens in new tab)`
-                        : channel.label
-                    }
+                    aria-label={isExternal ? `${channel.label} (opens in new tab)` : channel.label}
                   >
                     <span className={channelName}>{channel.label}</span>
                     <span className={channelMeta}>{channel.meta}</span>

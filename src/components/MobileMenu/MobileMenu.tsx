@@ -1,13 +1,7 @@
 import { FiGithub, FiLinkedin } from "react-icons/fi";
 import { SectionId } from "../../hooks/useActiveSection";
 import portfolio from "../../content/portfolio";
-import {
-  menuContainer,
-  menuNav,
-  menuItem,
-  menuFooter,
-  menuSocialLink,
-} from "./MobileMenu.css";
+import { menuContainer, menuNav, menuItem, menuFooter, menuSocialLink } from "./MobileMenu.css";
 
 const NAV_LINKS: { label: string; id: SectionId }[] = [
   { label: "Experience", id: "experience" },
@@ -24,12 +18,7 @@ interface MobileMenuProps {
   activeSection: SectionId;
 }
 
-export const MobileMenu = ({
-  id,
-  isOpen,
-  close,
-  activeSection,
-}: MobileMenuProps) => (
+export const MobileMenu = ({ id, isOpen, close, activeSection }: MobileMenuProps) => (
   <nav
     id={id}
     className={menuContainer[isOpen ? "open" : "closed"]}
@@ -41,9 +30,7 @@ export const MobileMenu = ({
         <a
           key={sectionId}
           href={`#${sectionId}`}
-          className={
-            menuItem[activeSection === sectionId ? "active" : "inactive"]
-          }
+          className={menuItem[activeSection === sectionId ? "active" : "inactive"]}
           aria-current={activeSection === sectionId ? "true" : undefined}
           onClick={close}
         >

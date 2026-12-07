@@ -43,11 +43,7 @@ export const Hero = () => {
             <HrefButton href={social.linkedin} blankTarget variant="secondary">
               LinkedIn
             </HrefButton>
-            <HrefButton
-              href={cv}
-              variant="secondary"
-              download="CV_IvanGonzalezAcuna.pdf"
-            >
+            <HrefButton href={cv} variant="secondary" download="CV_IvanGonzalezAcuna.pdf">
               Download CV
             </HrefButton>
           </div>
