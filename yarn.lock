@@ -1270,13 +1270,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"framer-motion@npm:^14.14.0":
-  version: 14.14.0
-  resolution: "framer-motion@npm:14.14.0"
+"framer-motion@npm:^15.0.2":
+  version: 15.0.2
+  resolution: "framer-motion@npm:15.0.2"
   dependencies:
-    motion-dom: "npm:14.14.0"
-    motion-utils: "npm:14.7.0"
-    tslib: "npm:^2.4.0"
+    motion-dom: "npm:15.0.2"
+    motion-utils: "npm:15.0.0"
   peerDependencies:
     react: ^18.0.0 || ^19.0.0
     react-dom: ^18.0.0 || ^19.0.0
@@ -1288,7 +1287,7 @@ __metadata:
       optional: true
     remix:
       optional: true
-  checksum: 10c0/405c7ac033bcc308a2444f54526cfc100b2a4373db66ec6d0da5b97c799802490c72a4623d1929a52642470ce6b5c451a1f15806d8bb8c9498a2e5b3d88825e3
+  checksum: 10c0/49f42a6e2d4a21b295c1d9198732e44de78477cc9b3c8371ae247ff5dffe3ecbe9ae985c8730d30b4e04f23d2639761a1a4f888d5b25b5eae1c7fbb8fa87cb41
   languageName: node
   linkType: hard
 
@@ -1343,7 +1342,7 @@ __metadata:
     "@vanilla-extract/css": "npm:^1.21.3"
     "@vanilla-extract/vite-plugin": "npm:^5.2.6"
     "@vitejs/plugin-react": "npm:^6.3.1"
-    framer-motion: "npm:^14.14.0"
+    framer-motion: "npm:^15.0.2"
     oxfmt: "npm:^0.82.0"
     oxlint: "npm:^1.97.0"
     react: "npm:^19.3.1"
@@ -1576,19 +1575,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"motion-dom@npm:14.14.0":
-  version: 14.14.0
-  resolution: "motion-dom@npm:14.14.0"
+"motion-dom@npm:15.0.2":
+  version: 15.0.2
+  resolution: "motion-dom@npm:15.0.2"
   dependencies:
-    motion-utils: "npm:14.7.0"
-  checksum: 10c0/8a320425f280d2b413bc4da3b161da30d192180e5b367c4379e17eccdb6070089c71ab794267f073ff4dbeea31b75dfdbfd45d44d9888865fc0b0d22d3ec13c5
+    motion-utils: "npm:15.0.0"
+  checksum: 10c0/aed1e1e8056df355b02e11a50d2fb2319101eae518c3f85d3cc8fd7f511a6b235dea35ac1c5d6ec3189c6770ffb7a0691770d477874354e161e3e96f4ea111e5
   languageName: node
   linkType: hard
 
-"motion-utils@npm:14.7.0":
-  version: 14.7.0
-  resolution: "motion-utils@npm:14.7.0"
-  checksum: 10c0/99f4fff3c164998a053ae698f171858735631d4da980d27de67817899a708b2d6ba7246a8fb007b1d883dfd90ee06cfaa1dcfb55abb00511c8e169eb0bd14769
+"motion-utils@npm:15.0.0":
+  version: 15.0.0
+  resolution: "motion-utils@npm:15.0.0"
+  checksum: 10c0/caa96496d2ccfbfbcc4dc177a1629c50068d566dfcffe4217c4e5eccdcd54430e39ebae1252c068d4d882d5c7e981291b082b81995f8f27cd798c79cfd0e1b17
   languageName: node
   linkType: hard
 
@@ -2045,13 +2044,6 @@ __metadata:
   version: 2.2.0
   resolution: "tinypool@npm:2.2.0"
   checksum: 10c0/93b2ce0e0cf1a83f003f577d05b0f9860d490d9c082d30687134f4724ea67501847a308c659f658f3cfa545a4cc4b3cd8a8d100d715245988989be6fb0acdcc4
-  languageName: node
-  linkType: hard
-
-"tslib@npm:^2.4.0":
-  version: 2.9.1
-  resolution: "tslib@npm:2.9.1"
-  checksum: 10c0/8ff46e7a4d19fa62c23483c89cf5ccc3906e742ef6e6d60bd3826b686143b300b4f6f04161cc1cf31a6b11fe70e1058ae4d4e4a108b5c68326d469684736a83c
   languageName: node
   linkType: hard
 
