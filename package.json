@@ -42,6 +42,9 @@
     "vite": "^8.4.2",
     "vite-plugin-sitemap": "^0.11.0"
   },
+  "resolutions": {
+    "@vanilla-extract/css/css-what": "^8.1.0"
+  },
   "engines": {
     "node": ">=24"
   },
