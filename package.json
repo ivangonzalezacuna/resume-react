@@ -37,7 +37,7 @@
     "@vanilla-extract/vite-plugin": "^5.2.6",
     "@vitejs/plugin-react": "^6.3.1",
     "oxfmt": "^0.83.0",
-    "oxlint": "^1.97.0",
+    "oxlint": "^1.98.0",
     "typescript": "^6.0.3",
     "vite": "^8.4.2",
     "vite-plugin-sitemap": "^0.11.0"
