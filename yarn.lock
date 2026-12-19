@@ -394,10 +394,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/geist-mono@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource-variable/geist-mono@npm:5.3.0"
-  checksum: 10c0/21a4097b3ccce08cbc181199f68a9193adc17d997ef8d883eab7565c6d79a82b2f8d7656f32f97b66f1f0b4ebba78a1a822c6318d55e0c5f572d74683ab036ee
+"@fontsource-variable/geist-mono@npm:^5.3.1":
+  version: 5.3.1
+  resolution: "@fontsource-variable/geist-mono@npm:5.3.1"
+  checksum: 10c0/cba6ea25010edf12d17ca6a70470b1590589612042ba071d9af31e6af8be071279cdf3dbeaf290a46c0d220e8e31e7f8d6c6b952669abff3affdffa87c9d5ba0
   languageName: node
   linkType: hard
 
@@ -1336,7 +1336,7 @@ __metadata:
   resolution: "ivangonzalez-resume@workspace:."
   dependencies:
     "@fontsource-variable/geist": "npm:^5.3.1"
-    "@fontsource-variable/geist-mono": "npm:^5.3.0"
+    "@fontsource-variable/geist-mono": "npm:^5.3.1"
     "@types/react": "npm:^19.3.4"
     "@types/react-dom": "npm:^19.3.0"
     "@vanilla-extract/css": "npm:^1.21.3"
