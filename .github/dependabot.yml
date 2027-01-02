@@ -13,6 +13,10 @@ updates:
     labels:
       - "dependencies"
     groups:
+      fontsource:
+        patterns:
+          - "@fontsource/*"
+          - "@fontsource-variable/*"
       react:
         patterns:
           - "react"
