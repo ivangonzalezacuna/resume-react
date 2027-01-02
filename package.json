@@ -23,8 +23,8 @@
     "ci": "yarn check && vite build"
   },
   "dependencies": {
-    "@fontsource-variable/geist": "^5.3.1",
-    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@fontsource-variable/geist": "^6.0.1",
+    "@fontsource-variable/geist-mono": "^6.0.1",
     "@vanilla-extract/css": "^1.21.3",
     "framer-motion": "^15.0.3",
     "react": "^19.3.1",
